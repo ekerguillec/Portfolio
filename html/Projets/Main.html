@@ -648,22 +648,12 @@
               </svg>
             </div>
             <div>
-              <div class="card-video">
-                <video
-                  id="poulpong-video"
-                  autoplay
-                  muted
-                  loop
-                  playsinline
-                  preload="auto"
-                  aria-label="Démonstration du jeu Poul'Pong"
-                >
-                  <source
-                    src="../../videos/Poulpong.mp4"
-                    type="video/mp4"
-                  />
-                </video>
-              </div>    
+              <div class="card-image">
+                <img
+                  src="../../images/Poulpong.png"
+                  alt="Design du logo Poul'Pong"
+                />
+              </div>
               <p class="card-label">Jeu interactif</p>
               <h3 class="card-title">Poul'Pong</h3>
               <p class="card-desc">
@@ -800,20 +790,5 @@
 
     <script src="../../js/theme-toggle.js"></script>
     <script src="../../js/navbar.js"></script>
-    <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const video = document.getElementById("poulpong-video");
-
-        if (video) {
-          video.muted = true;
-          video.defaultMuted = true;
-          video.loop = true;
-
-          video.play().catch(function (error) {
-            console.warn("Lecture automatique bloquée :", error);
-          });
-        }
-      });
-    </script>
   </body>
 </html>
